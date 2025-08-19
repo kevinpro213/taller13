@@ -6,7 +6,7 @@
 
 Plantilla educativa de API REST con **.NET 9** y **Clean Architecture**. Incluye patrones Repository/Unit of Work, Entity Framework Core y TODOs estructurados para estudiantes.
 
-## 🎯 Características
+## 🎯 Características pabloteamo
 
 - **Clean Architecture** (Domain, Application, Infrastructure, API)
 - **Repository & Unit of Work** patterns
